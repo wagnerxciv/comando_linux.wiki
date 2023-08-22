@@ -1,3 +1,5 @@
+# COMANDO BASICO LX
+
 * `cd`: Entra no diretório especificado. - ENTRAR
 * `cd`:: Retorna para a pasta raíz do usuário - SAIR
 * `cd `~: Retorna ao diretório anterior - RETORNAR
